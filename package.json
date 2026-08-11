@@ -95,7 +95,7 @@
 		"husky": "9.1.7",
 		"lint-staged": "16.1.2",
 		"mdx": "0.3.1",
-		"postcss": "8.5.6",
+		"postcss": "8.5.23",
 		"semantic-release": "24.2.6",
 		"sharp": "0.34.2",
 		"tailwindcss": "^4.1.11",
